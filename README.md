@@ -8,6 +8,6 @@ License, version 3 only (AGPL-3.0-only); see [LICENSE](LICENSE).
 
 The license covers only the code written for this repository. It does not cover:
 
-- the sample texts in `Ruby/WordFrequency/sample*.txt`, which are excerpts from published academic and fiction sources and stay with their copyright holders;
-- the problem statements behind the `HackerRank` folders, which belong to HackerRank (the solutions are covered);
-- `Rust/guessing_game`, which follows the example in *The Rust Programming Language* (MIT or Apache-2.0, at your option).
+- `Ruby/WordFrequency/sampleACAD.txt`, `sampleFICT.txt` and `sampleMICUSP.txt`, excerpts from published academic and fiction sources, and `Ruby/HappyWords/sample_article_text.txt`, a copy of a published newspaper article. These stay with their copyright holders.
+- In the `HackerRank` folders, HackerRank's problem statements, the template code it supplies (such as the `Main` and `OUTPUT_PATH` harness), and its sample input and output files. Only the original solution code is covered.
+- `Rust/guessing_game`, which follows the example in *The Rust Programming Language* and is available under MIT or Apache-2.0, at your option.
